@@ -123,17 +123,6 @@ pip install torch numpy matplotlib
 
 ---
 
-## Usage
-
-Open the notebook in Jupyter or Kaggle and run all cells in order. The notebook is self-contained — data is generated synthetically; no external datasets are required.
-
-```bash
-jupyter notebook multiplicative-rnn.ipynb
-```
-
----
-
-## Citation / Reference
 
 If you build on this experiment, please link back to the original notebook or this repository.
 
